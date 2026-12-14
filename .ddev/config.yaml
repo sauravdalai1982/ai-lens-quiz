@@ -1,0 +1,5 @@
+name: ai-lens-quiz
+type: php
+docroot: public
+php_version: "8.4"
+webserver_type: nginx-fpm
